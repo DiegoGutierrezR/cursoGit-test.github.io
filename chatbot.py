@@ -10,6 +10,8 @@ cuenta = "12 34567890123456 9"
 saldoActual = 1700.00
 
 saldosAnteriores = {
+# ...
+# ...
     "1": str(round(saldoActual * random.random(), 2)),
     "2": str(round(saldoActual * random.random(), 2)),
     "3": str(round(saldoActual * random.random(), 2))
