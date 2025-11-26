@@ -145,7 +145,7 @@ respuestas = {
 
 }
 
-palabras_menu = ["menu", "cuenta", "saldo", "operaciones", "banco"]
+palabras_menu = ["menu", "cuenta", "saldo", "operaciones", "banco","consulta"]
 
 def procesar_mensaje():
     texto = entrada.get().lower()
