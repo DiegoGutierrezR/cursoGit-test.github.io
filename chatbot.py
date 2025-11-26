@@ -72,6 +72,7 @@ def procesar_menu(texto):
     elif "ayuda" in texto:
         return (
             "Puedo ayudarte con estas peticiones:\n"
+            "- gracias\n"
             "- cuenta\n"
             "- saldo actual\n"
             "- balance mensual\n"
