@@ -7,7 +7,7 @@ import time
 
 # DATOS DE LA CUENTA
 cuenta = "12 34567890123456 9"
-saldoActual = 1250.00
+saldoActual = 1500.00
 
 saldosAnteriores = {
     "1": str(round(saldoActual * random.random(), 2)),
